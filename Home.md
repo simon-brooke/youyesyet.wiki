@@ -5,3 +5,4 @@ Things that need to be thought about
 * [[Name]]
 * [[Project Organisation]]
 * [[Social Organisation]]
+* [[What will this cost and how will we fund it]]
