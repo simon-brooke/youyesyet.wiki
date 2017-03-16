@@ -12,19 +12,19 @@ If we're renting a couple of servers per shard to run the database, there's no r
 
 So assuming we have a pattern over the 18 months up to polling day
 
-    +----------------------------------------+------------+------------+------------+------------+
-    | Period                                 | West       | East       | North      | Cost       |
-    +----------------------------------------+------------+------------+------------+------------+
-    | First nine months                      | 1 shard                              |   £720     |
-    +----------------------------------------+------------+-------------------------+------------+
-    | Next six months                        | 1 shard    | 1 shard                 |   £960     |
-    +----------------------------------------+------------+------------+------------+------------+
-    | Next two months                        | 1 shard    | 1 shard    | 1 shard    |   £600     |
-    |                                        | + dockers  |            |            |            |
-    +----------------------------------------+------------+------------+------------+------------+
-    | Final month                            | 2 shards?  | 1 shard    | 1 shard    |   £500     |
-    |                                        | + dockers  | + dockers  | + dockers  |            |
-    +----------------------------------------+------------+------------+------------+------------+
+    +---------------------------+------------+------------+------------+------------+
+    | Period                    | West       | East       | North      | Cost       |
+    +---------------------------+------------+------------+------------+------------+
+    | First nine months         | 1 shard                              |   £720     |
+    +---------------------------+------------+-------------------------+------------+
+    | Next six months           | 1 shard    | 1 shard                 |   £960     |
+    +---------------------------+------------+------------+------------+------------+
+    | Next two months           | 1 shard    | 1 shard    | 1 shard    |   £600     |
+    |                           | + dockers  |            |            |            |
+    +---------------------------+------------+------------+------------+------------+
+    | Final month               | 2 shards?  | 1 shard    | 1 shard    |   £500     |
+    |                           | + dockers  | + dockers  | + dockers  |            |
+    +---------------------------+------------+------------+------------+------------+
 
 So that's probably under £3,000 in server rental over the period, which is fairly manageable. We can easily crowd-fund that. There also needs to be an analysis server which replicates data from all the shards over night. That's probably a real physical machine which sits in someone's office somewhere, and we probably have to buy it. About £2500?
 
