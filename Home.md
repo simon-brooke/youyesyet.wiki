@@ -1,4 +1,4 @@
-This is at present just an ideas scratchpad. At some stage some nice person will need to organise it.
+This wiki is at present just an ideas scratchpad. At some stage some nice person will need to organise it.
 
 Things that need to be thought about
 
