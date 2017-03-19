@@ -30,6 +30,18 @@ So that's probably under £3,000 in server rental over the period, which is fair
 
 We will get the voters roll data soon after the campaign begins, if we register as a participating body or make and arrangement with some group who has registered. But I don't yet know what format it will come in and it certainly won't be geocoded. We can buy geocoding as a service; Google will geocode 2500 addresses a day for free, and charge 1 US$ for each 2000 extra. But we will have of the order of 1.5 million addresses to geocode, so we're going to need to budget around £1,000 for geocoding. Again, this isn't big money.
 
-However, I think we also need to hire a good sysadmin - probably part time in the first nine months, but certainly full time towards the end. Such people don't come cheap, although we might find a pro-indy one who was prepared to work for cheap. But I think we need to budget around £50-80,000 to pay that person, and that starts to look like serious money.
+## System Administration
 
-In summary I'm confident we can build this app and deliver it to the campaign inside £100,000. If we have something that works well by the end of this summer, it's worth trying to crowd-fund that. And we don't have to crowd fund it all in a oner - the first few months will be relatively cheap. If it works, I'm sure we will find the funding.
+However, we're going to have to have good system administration. I think we need to have one sysadmin on on duty every evening that significant numbers of folk are out canvassing, which, towards the end of the campaign, will be every evening.
+
+## Volunteer System Administration
+
+If we're going to do this just on voluntary system administration, it would save a huge amount of money. But we would need a rota of about ten suitably qualified sysadmins, and we'd need systems to support their working as a team. This may be a big ask. If system administration fails at a key point, it will undermine confidence in the system.
+
+## Professional system administration
+
+The alternative is that we hire a good sysadmin - probably part time in the first nine months, but certainly full time towards the end. Such people don't come cheap, although we might find a pro-indy one who was prepared to work for cheap. But I think we would need to budget around £50-80,000 to pay that person, and that starts to look like serious money. This person would still need some volunteer help, as in the last few months cover will be needed every night.
+
+## Summary
+
+In summary I'm confident we can build this app and deliver it to the campaign inside £100,000 (with a paid sysadmin) or £15,000 (without). If we have something that works well by the end of this summer, it's worth trying to crowd-fund that. And we don't have to crowd fund it all in a oner - the first few months will be relatively cheap. If it works, I'm sure we will find the funding.
